@@ -1,6 +1,6 @@
 # Nexsite: Data Center Siting on the US Grid
 
-Built at the MIT Energy and Climate Hackathon 2025 (November 14 to 16) by Aalyaan and Snigdha.
+Built at the MIT Energy and Climate Hackathon 2025 (November 14 to 16) by Aalyaan, Meg, Snigdha and Tom.
 
 **Prompt:** where do we place a data center on the grid?
 
